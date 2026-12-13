@@ -1,31 +1,25 @@
-Thanks for helping make GitHub safe for everyone.
+# Security Policy
 
-## Security
+## Scope
 
-GitHub takes the security of our software products and services seriously, including all of the open source code repositories managed through our GitHub organizations, such as [GitHub](https://github.com/GitHub).
+This policy applies to security issues in changes maintained in this fork. It does not replace the security policy of the upstream GitHub project. If a vulnerability affects software owned and maintained by upstream, follow that upstream project's official disclosure process.
 
-Even though [open source repositories are outside of the scope of our bug bounty program](https://bounty.github.com/scope) and therefore not eligible for bounty rewards, we will ensure that your finding gets passed along to the appropriate maintainers for remediation.
+## Reporting a vulnerability in this repository
 
-## Reporting Security Issues
+**Do not disclose vulnerability details in public issues, discussions, pull requests, or commits.**
 
-If you believe you have found a security vulnerability in any GitHub-owned repository, please report it to us through coordinated disclosure.
+If GitHub's private vulnerability reporting is enabled for this repository, use the private report feature:
 
-**Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
+https://github.com/eibethsgm-oss/.github/security/advisories/new
 
-Instead, please send an email to opensource-security[@]github.com.
+If the private report feature is unavailable, contact the repository maintainer through the GitHub profile at https://github.com/eibethsgm-oss and request a private reporting channel. Do not send exploit details, secrets, personal data, or proof-of-concept payloads until a private channel has been confirmed.
 
-Please include as much of the information listed below as you can to help us better understand and resolve the issue:
+## Information to include after a private channel is established
 
-  * The type of issue (e.g., buffer overflow, SQL injection, or cross-site scripting)
-  * Full paths of source file(s) related to the manifestation of the issue
-  * The location of the affected source code (tag/branch/commit or direct URL)
-  * Any special configuration required to reproduce the issue
-  * Step-by-step instructions to reproduce the issue
-  * Proof-of-concept or exploit code (if possible)
-  * Impact of the issue, including how an attacker might exploit the issue
+- Affected file paths and commit or branch.
+- Impact and security boundary affected.
+- Minimal reproduction steps and safe proof of concept.
+- Relevant environment and configuration.
+- Suggested mitigation, if known.
 
-This information will help us triage your report more quickly.
-
-## Policy
-
-See [GitHub's Safe Harbor Policy](https://docs.github.com/en/site-policy/security-policies/github-bug-bounty-program-legal-safe-harbor)
+Please allow the maintainer a reasonable opportunity to acknowledge and investigate the report before any public disclosure.
