@@ -7,7 +7,7 @@
 - Added a regression test and a read-only GitHub Actions workflow.
 
 ## Regression evidence
-- [Security Policy Regression Tests run 49150189239](https://github.com/eibethsgm-oss/.github/actions/runs/49150189239): passed.
+- [Security Policy Regression Tests run 49150584221](https://github.com/eibethsgm-oss/.github/actions/runs/49150584221): passed.
 
 ## Residual risks / required maintainer action
 - The GitHub private vulnerability reporting feature must be enabled and tested in repository settings. If unavailable, the policy asks reporters to request a secure channel without sending vulnerability details.
